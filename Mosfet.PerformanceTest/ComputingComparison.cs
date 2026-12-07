@@ -1,11 +1,13 @@
 using System.Diagnostics;
 
+const int limit = 100_000_000_0;
+
 //传统计算
 long sum = 0;
 Stopwatch stopwatch = Stopwatch.StartNew();
 stopwatch.Start();
 
-for (int i = 1; i <= 100_000_000_0; i++)
+for (long i = 1; i <= limit; i++)
 {
     sum += i;
 }
@@ -22,7 +24,7 @@ long sum1 = 0;
 Console.WriteLine("");
 
 stopwatch.Start();
-for (int i = 1; i <= 100_000_000_0; i += 4)
+for (long i = 1; i <= limit; i += 4)
 {
     sum1 += i;
     sum1 += (i + 1);
@@ -41,7 +43,7 @@ long sum2 = 0;
 Console.WriteLine();
 
 stopwatch.Start();
-for (int i = 1; i <= 100_000_000_0; i += 10)
+for (long i = 1; i <= limit; i += 10)
 {
     sum2 += i;
     sum2 += (i + 1);
@@ -67,7 +69,7 @@ stopwatch.Reset();
 
 stopwatch.Start();
 long num0 = 0, num1 = 0, num2 = 0, num3 = 0, num4 = 0, num5 = 0, num6 = 0, num7 = 0, num8 = 0, num9 = 0;
-for (int i = 1; i < 100_000_000_0; i += 10)
+for (long i = 1; i < limit; i += 10)
 {
     num0 += i;
     num1 += (i + 1);
